@@ -5,7 +5,6 @@ on:
 - pull_request
 
 env:
-  VCPKG_BINARY_SOURCES: "clear;x-gha,readwrite"
   VCPKG_REVISION: 511f8b2c27b6f4990b10eed3a0ea1273f3cbc5f9
 
 jobs:
